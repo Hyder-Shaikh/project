@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Voting Machine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>Online Voting Machine</h2>
+
+      <input type="text" id="voterId" placeholder="Enter Voter ID" />
+      <input type="number" id="voterAge" placeholder="Enter Age" />
+
+      <button class="vote-btn" onclick="vote('A')">Vote Party A</button>
+      <button class="vote-btn" onclick="vote('B')">Vote Party B</button>
+      <button class="vote-btn" onclick="vote('C')">Vote Party C</button>
+
+      <p class="error-msg" id="errorMsg">Not Eligible (18+ only)</p>
+
+      <button class="result-btn" onclick="showResult()">
+        Show Final Result
+      </button>
+    </div>
+
+
+    <script src="app.js"></script>
+  </body>
+</html>
